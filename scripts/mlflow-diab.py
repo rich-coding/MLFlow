@@ -23,7 +23,7 @@ from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_squared_error
 
 # defina el servidor para llevar el registro de modelos y artefactos
-mlflow.set_tracking_uri('http://localhost:5000')
+#mlflow.set_tracking_uri('http://localhost:5000')
 # registre el experimento
 experiment = mlflow.set_experiment("sklearn-diab")
 
@@ -32,8 +32,8 @@ experiment = mlflow.set_experiment("sklearn-diab")
 with mlflow.start_run(experiment_id=experiment.experiment_id):
     # defina los parámetros del modelo
     n_estimators = 200 
-    max_depth = 6
-    max_features = 4
+    max_depth = 8
+    max_features = 6
     # Cree el modelo con los parámetros definidos y entrénelo
     rf = RandomForestRegressor(n_estimators = n_estimators, max_depth = max_depth, max_features = max_features, n_jobs=-1)
     rf.fit(X_train, y_train)
