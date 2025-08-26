@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/repos/MLFlow/mlruns/233790206191823139/c55996ef8d7f415cbefe685b8e3955e0/artifacts
+end_time: 1756183916185
+entry_point_name: ''
+experiment_id: '233790206191823139'
+lifecycle_stage: active
+run_id: c55996ef8d7f415cbefe685b8e3955e0
+run_name: bold-sloth-830
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756183910125
+status: 3
+tags: []
+user_id: rsmur

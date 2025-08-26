@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/repos/MLFlow/mlruns/233790206191823139/5bd73db4c79a41cda39eef2cf017e532/artifacts
+end_time: 1756183825482
+entry_point_name: ''
+experiment_id: '233790206191823139'
+lifecycle_stage: active
+run_id: 5bd73db4c79a41cda39eef2cf017e532
+run_name: dashing-chimp-124
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756183816579
+status: 3
+tags: []
+user_id: rsmur
