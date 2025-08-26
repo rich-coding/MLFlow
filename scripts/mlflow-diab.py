@@ -31,7 +31,7 @@ experiment = mlflow.set_experiment("sklearn-diab")
 # Para ver el resultado de las corridas haga click en Experimentos en el menú izquierdo. 
 with mlflow.start_run(experiment_id=experiment.experiment_id):
     # defina los parámetros del modelo
-    n_estimators = 200 
+    n_estimators = 250 
     max_depth = 8
     max_features = 6
     # Cree el modelo con los parámetros definidos y entrénelo
